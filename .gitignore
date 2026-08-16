@@ -1,0 +1,8 @@
+### Jupyter Notebook checkpoints and cache ###
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+__pycache__/
+
+### System Files (Mac/Windows) ###
+.DS_Store
+Thumbs.db
